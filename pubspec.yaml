@@ -1,0 +1,25 @@
+name: trip_app
+description: TripPack, a personal travel planner built with Flutter and Firebase.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cloud_firestore: ^5.6.12
+  cupertino_icons: ^1.0.8
+  firebase_auth: ^5.7.0
+  firebase_core: ^3.15.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon_fg.png
