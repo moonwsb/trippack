@@ -35,8 +35,8 @@ You need Flutter with Dart 3.10.3 or a compatible 3.x release, the Firebase CLI,
 1. Clone the app and install its dependencies.
 
    ```sh
-   git clone https://github.com/moonwsb/trip_app.git
-   cd trip_app
+   git clone https://github.com/moonwsb/trippack.git
+   cd trippack
    flutter pub get
    ```
 
